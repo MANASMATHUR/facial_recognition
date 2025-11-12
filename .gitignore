@@ -1,0 +1,10 @@
+   __pycache__/
+   *.pyc
+   data/fer2013.csv
+   data/*.zip
+   data/haarcascade_frontalface_default.xml
+   models/
+   *.joblib
+   *_report.txt
+   .ipynb_checkpoints/
+   facial-emotion-recognition-vgg19-fer2013.ipynb
